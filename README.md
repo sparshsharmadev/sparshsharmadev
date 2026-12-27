@@ -10,6 +10,8 @@ I'm **Sparsh Sharma**, a B.Tech Computer Science student at SAREC, Mirzapur, fro
 
 > I like products whose behavior I can explain.
 
+Open to remote frontend / full-stack internships and small paid freelance builds.
+
 <br>
 
 ---
@@ -36,6 +38,18 @@ It ships with UPI subscriptions, an admin dashboard and an Android APK, so it's 
 
 <table>
   <tr>
+    <td width="30%" valign="top"><h3>Syzweft</h3><sub>Device-first messenger</sub></td>
+    <td valign="top"><b>Chats that live on your devices, not a server.</b><br>Message, call, and share original files. When a transfer drops, it can resume from verified bytes instead of starting over.<br><sub>Rust. <a href="https://github.com/sparshsharmadev/syzweft">Source</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>Avacadooh</h3><sub>Local AI workbench</sub></td>
+    <td valign="top"><b>Run local models with your hardware in view.</b><br>A local AI workbench with a Rust backend and C++ hardware detection on Windows and Linux. Download and chat with local Ollama models, with RAM-safe model unloading for smaller laptops.<br><sub>JavaScript, Rust, C++, Ollama. <a href="https://avacadooh.web.app/">Project site</a> and <a href="https://github.com/sparshsharmadev/avacadooh">source</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>Clipfuse</h3><sub>Brief to MP4</sub></td>
+    <td valign="top"><b>Turn a creative brief into a finished video.</b><br>Gemini plans the scenes, Wan2GP generates the clips, FFmpeg formats them, and Remotion assembles the final MP4. Self-hosted, with your own provider keys.<br><sub>JavaScript, Gemini, FFmpeg, Remotion. <a href="https://github.com/sparshsharmadev/clipfuse">Source</a></sub></td>
+  </tr>
+  <tr>
     <td width="30%" valign="top"><h3>Polaris</h3><sub>Smart India Hackathon 2026</sub></td>
     <td valign="top"><b>An expedition planner that works with no signal.</b><br>An offline-first prototype for supply operations at polar research stations. I led a team of six on interface, local-first data and planning. It's a prototype: station status and telemetry are simulated.<br><sub>React, Vite, IndexedDB, CRDT concepts. <a href="https://github.com/sparshsharmadev/polaris">Source</a></sub></td>
   </tr>
@@ -53,7 +67,7 @@ It ships with UPI subscriptions, an admin dashboard and an Android APK, so it's 
   </tr>
   <tr>
     <td valign="top"><h3>Conduit</h3></td>
-    <td valign="top"><b>Real-time chat, from phone to database.</b><br>A React Native client, a Node and Express server, live updates over Socket.io, and Prisma underneath. My way of understanding the whole messaging path.<br><sub><a href="https://github.com/sparshsharmadev/Conduit">Source</a></sub></td>
+    <td valign="top"><b>Real-time chat, from phone to database.</b><br>A React Native chat prototype built on Firebase and Supabase. My way of understanding the whole messaging path.<br><sub><a href="https://github.com/sparshsharmadev/Conduit">Source</a></sub></td>
   </tr>
 </table>
 
@@ -86,7 +100,7 @@ Since early 2026 I've co-led **bits&bytes Bengaluru**, a developer community tha
 
 **Interfaces:** HTML, CSS, JavaScript, TypeScript, React, React Native, Expo, Next.js
 
-**Servers and data:** Node.js, Express, Firebase, PostgreSQL, MongoDB, Prisma, REST APIs
+**Servers and data:** Rust, Node.js, Express, Firebase, PostgreSQL, MongoDB, Prisma, REST APIs
 
 **AI work:** Groq, Gemini and Mistral APIs, plus PyTorch for independent study
 
@@ -96,4 +110,4 @@ Since early 2026 I've co-led **bits&bytes Bengaluru**, a developer community tha
 
 [sparshsharmadev@gmail.com](mailto:sparshsharmadev@gmail.com) · [Portfolio](https://sparshsharma.lol) · [Resume](https://sparshsharma.lol/resume.html) · [LinkedIn](https://linkedin.com/in/sparshsharmadev) · [X](https://x.com/sparshsharmadev) · [dev.to](https://dev.to/sparshsharmadev) · [Medium](https://medium.com/@sparshsharmadev)
 
-<sub>Last updated November 2026.</sub>
+<sub>Last updated December 2026.</sub>
