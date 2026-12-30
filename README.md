@@ -6,7 +6,7 @@
 
 How information moves through a product. What the app does when the connection drops. How one small interface decision changes whether you trust it.
 
-I'm **Sparsh Sharma**, a B.Tech Computer Science student at SAREC, Mirzapur, based in Bengaluru. I build web and mobile software: interfaces, APIs, auth, data flows, AI integrations, and products that keep working offline.
+I'm **Sparsh Sharma**, a software builder based in Bengaluru. I build web and mobile software: interfaces, APIs, auth, data flows, AI integrations, and products that keep working offline.
 
 > I like products whose behavior I can explain.
 
