@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Sparsh Sharma. Software developer." width="100%">
+<img src="./readme-banner.png" alt="Sparsh Sharma. Software developer." width="100%">
 
 <br>
 
