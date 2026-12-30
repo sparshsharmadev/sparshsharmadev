@@ -1,96 +1,37 @@
 <img src="./readme-banner.png" alt="Sparsh Sharma. Software developer." width="100%">
 
-<br>
+# Hey, I’m Sparsh Sharma.
 
-# I want to know what happens beneath the interface.
+In ninth grade I watched *Iron Man* and decided to build JARVIS. I got as far as a Flask chatbot. I called it JARVIS anyway.
 
-How information moves through a product. What the app does when the connection drops. How one small interface decision changes whether you trust it.
+I’m a computer science student from Bengaluru, and I keep finding new reasons to build chat apps.
 
-I'm **Sparsh Sharma**, a software builder based in Bengaluru. I build web and mobile software: interfaces, APIs, auth, data flows, AI integrations, and products that keep working offline.
+## Why is my own video downloading?
 
-> I like products whose behavior I can explain.
+I tapped a 170.5 MB video in [Syzweft](https://github.com/sparshsharmadev/syzweft), the open-source messenger I’m working on. The download started at zero. **I was on the same device I’d sent it from.**
 
-Open to remote frontend or full-stack internships and small paid freelance builds.
+The thumbnail was still there. The player couldn’t find the original. Now Syzweft keeps an encrypted copy on the device and reads just the parts you need as you scrub.
 
-<br>
+Here’s how I test it now. I send a clip, close the app, turn on airplane mode, then open the chat and skip to the last few seconds.
 
----
+[What changed in the player](https://sparshsharma.lol/blog/syzweft) · [Try the preview](https://syzweft.web.app/downloads.html)
 
-<br>
+## Two other chat boxes
 
-## Also on the shelf
+- **[Manshverse](https://github.com/sparshsharmadev/manshverse-web)** picks a model for each message. When a retry switches models, the app shows which one actually replied. [Follow a request through the code](https://sparshsharma.lol/blog/building-ai-routing-engine)
+- **[Avacadooh](https://github.com/sparshsharmadev/avacadooh)** runs models locally with Ollama. It estimates what fits in your laptop’s memory and unloads the previous model when you switch.
 
-<table>
-  <tr>
-    <td width="30%" valign="top"><h3>Syzweft</h3><sub>Device-first messenger</sub></td>
-    <td valign="top"><b>Chats that live on your devices, not a server.</b><br>Message, call, and share original files. When a transfer drops, it can resume from verified bytes instead of starting over.<br><sub>Rust. <a href="https://github.com/sparshsharmadev/syzweft">Source</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>Avacadooh</h3><sub>Local AI workbench</sub></td>
-    <td valign="top"><b>Run local models with your hardware in view.</b><br>A local AI workbench with a Rust backend and C++ hardware detection on Windows and Linux. Download and chat with local Ollama models, with RAM-safe model unloading for smaller laptops.<br><sub>JavaScript, Rust, C++, Ollama. <a href="https://avacadooh.web.app/">Project site</a> and <a href="https://github.com/sparshsharmadev/avacadooh">source</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>Clipfuse</h3><sub>Brief to MP4</sub></td>
-    <td valign="top"><b>Turn a creative brief into a finished video.</b><br>Gemini plans the scenes, Wan2GP generates the clips, FFmpeg formats them, and Remotion assembles the final MP4. Self-hosted, with your own provider keys.<br><sub>JavaScript, Gemini, FFmpeg, Remotion. <a href="https://github.com/sparshsharmadev/clipfuse">Source</a></sub></td>
-  </tr>
-  <tr>
-    <td width="30%" valign="top"><h3>Polaris</h3><sub>Smart India Hackathon 2026</sub></td>
-    <td valign="top"><b>An expedition planner that works with no signal.</b><br>An offline-first prototype for supply operations at polar research stations. I led a team of six on interface, local-first data and planning. It's a prototype: station status and telemetry are simulated.<br><sub>React, Vite, IndexedDB, CRDT concepts. <a href="https://github.com/sparshsharmadev/polaris">Source</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>LoreSync</h3><sub>In early development</sub></td>
-    <td valign="top"><b>Your chat exports, explored in the browser.</b><br>Load a WhatsApp text export or a Discord JSON export and see activity, participants and milestones. Analysis runs locally. No sentiment scores, no relationship verdicts.<br><sub>TypeScript, React, IndexedDB, Supabase. <a href="https://github.com/sparshsharmadev/loresync">Source</a> and <a href="https://loresyncweb.vercel.app">preview</a> (use synthetic chats)</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>Lexivoid</h3></td>
-    <td valign="top"><b>A word for the feeling you can't name.</b><br>Describe a feeling or situation and the app asks Mistral for an English word to explore.<br><sub>JavaScript, Node.js, Mistral API, Vercel. <a href="https://lexivoid.vercel.app">Try it</a> or <a href="https://github.com/sparshsharmadev/Lexivoid">read the code</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>MilkDream</h3></td>
-    <td valign="top"><b>Save a moment. Open it later.</b><br>A digital time capsule for the things you want to come back to.<br><sub>Next.js, Firebase. <a href="https://milkdream.vercel.app">Try it</a> or <a href="https://github.com/sparshsharmadev/milkdream">read the code</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>Conduit</h3></td>
-    <td valign="top"><b>Real-time chat, from phone to database.</b><br>A React Native chat prototype built on Firebase and Supabase. My way of understanding the whole messaging path.<br><sub><a href="https://github.com/sparshsharmadev/Conduit">Source</a></sub></td>
-  </tr>
-</table>
+## Try breaking these
 
-<br>
+I turned a few software bugs into [experiments you can run in your browser](https://sparshsharma.lol/reference).
 
-## Built for other people
+- [Turn one message into two](https://sparshsharma.lol/reference/sse-line-endings) by moving the cut from byte 7 to byte 8. Watch where the two parsers disagree.
+- [Divide ten crates between two offline research stations](https://sparshsharma.lol/reference/offline-reservations). Let each station reserve up to five, then let one ask for six and the other for four. Why does someone have to wait?
 
-**[RASHMÉ](https://www.rashme.in)** is the official site for a hair-care brand, with the product story, an ingredient guide and care rituals.
-
-<br>
-
-## Community
-
-Since early 2026, I've co-led **bits&bytes Bengaluru**, a developer community that runs meetups, hackathons and technical sessions. I built and maintain [its website](https://bangalore.gobitsnbytes.org).
-
-<br>
-
-## Writing
-
-- [Learning How Transformers Work with PyTorch](https://sparshsharma.lol/blog/building-transformers-from-scratch): tokens, embeddings, self-attention and causal masking. A learning exercise, and the post says so.
-
-<br>
+I also play geography games and spot planes. One of my geography rabbit holes turned into [a slider that takes you from the equator to the midnight sun](https://sparshsharma.lol/blog/midnight-sun).
 
 ---
 
-<br>
+I help run hackathons and build nights at [bits&bytes Bengaluru](https://bangalore.gobitsnbytes.org/team). I’m open to remote frontend or full-stack internships and small freelance projects.
 
-## The toolbox
-
-**Interfaces:** HTML, CSS, JavaScript, TypeScript, React, React Native, Expo, Next.js
-
-**Servers and data:** Rust, Node.js, Express, Firebase, PostgreSQL, MongoDB, Prisma, REST APIs
-
-**AI work:** Groq, Gemini and Mistral APIs, plus PyTorch for independent study
-
-**Shipping:** Git, GitHub, Vercel
-
-## Say hello
-
-[sparshsharmadev@gmail.com](mailto:sparshsharmadev@gmail.com) · [Portfolio](https://sparshsharma.lol) · [Resume](https://sparshsharma.lol/resume.html) · [LinkedIn](https://linkedin.com/in/sparshsharmadev) · [X](https://x.com/sparshsharmadev) · [dev.to](https://dev.to/sparshsharmadev) · [Medium](https://medium.com/@sparshsharmadev)
-
-<sub>Last updated December 30, 2026.</sub>
+[Email me](mailto:sparshsharmadev@gmail.com) · [Portfolio](https://sparshsharma.lol/) · [Résumé](https://sparshsharma.lol/resume) · [LinkedIn](https://linkedin.com/in/sparshsharmadev) · [X](https://x.com/sparshsharmadev)
