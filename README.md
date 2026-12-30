@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Sparsh Sharma. Software developer, founder of Manshverse." width="100%">
+<img src="./banner.svg" alt="Sparsh Sharma. Software developer." width="100%">
 
 <br>
 
@@ -11,22 +11,6 @@ I'm **Sparsh Sharma**, a software builder based in Bengaluru. I build web and mo
 > I like products whose behavior I can explain.
 
 Open to remote frontend or full-stack internships and small paid freelance builds.
-
-<br>
-
----
-
-<br>
-
-## Manshverse: one chat app that chooses its own model
-
-I started Manshverse in March 2026 and built it alone. It's a chat app for **web and Android** where you pick an AI model or talk to a character persona. Behind it are Groq, Gemini and Mistral, with routing based on what you ask.
-
-It ships with UPI subscriptions, an admin dashboard and an Android APK, so it's a real product with real plumbing, not a demo.
-
-**Read the story:** [case study](https://sparshsharma.lol/case-manshverse.html) · **Use it:** [manshverse.site](https://manshverse.site) · **Code:** [web](https://github.com/sparshsharmadev/manshverse-web) and [Android](https://github.com/sparshsharmadev/manshverse-app)
-
-*Built with React, React Native, Expo, Firebase, Groq and Gemini.*
 
 <br>
 
@@ -75,7 +59,7 @@ It ships with UPI subscriptions, an admin dashboard and an Android APK, so it's 
 
 ## Built for other people
 
-**[RASHMÉ](https://www.rashme.in)** is the official site for a hair-care brand, with the product story, an ingredient guide and care rituals. **[Durga Agency](https://durgaagency.vercel.app)** is an agency site with a Canvas-based interactive visual and animated motion.
+**[RASHMÉ](https://www.rashme.in)** is the official site for a hair-care brand, with the product story, an ingredient guide and care rituals.
 
 <br>
 
@@ -88,7 +72,6 @@ Since early 2026, I've co-led **bits&bytes Bengaluru**, a developer community th
 ## Writing
 
 - [Learning How Transformers Work with PyTorch](https://sparshsharma.lol/blog/building-transformers-from-scratch): tokens, embeddings, self-attention and causal masking. A learning exercise, and the post says so.
-- [Connecting AI models in Manshverse](https://sparshsharma.lol/blog/building-ai-routing-engine): how I chose between models, wired up three providers, and shipped the same chat to web and Android.
 
 <br>
 
