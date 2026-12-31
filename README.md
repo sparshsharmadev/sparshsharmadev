@@ -1,7 +1,7 @@
 <img src="./readme-banner.png" width="100%" alt="Sparsh Sharma, software developer. A moonlit lake in pixel art.">
 
 <p align="center">
-  <a href="https://sparshsharma.lol/">Portfolio</a> · <a href="https://sparshsharma.lol/reference">Experiments</a> · <a href="https://sparshsharma.lol/resume">Résumé</a> · <a href="mailto:sparshsharmadev@gmail.com">Email</a>
+  <a href="https://sparshsharma.lol/">Portfolio</a> · <a href="https://sparshsharmadev.github.io/noemarium/">Noemarium</a> · <a href="https://sparshsharma.lol/reference">Experiments</a> · <a href="https://sparshsharma.lol/resume">Résumé</a> · <a href="mailto:sparshsharmadev@gmail.com">Email</a>
 </p>
 
 ### 01　[Syzweft](https://github.com/sparshsharmadev/syzweft)
@@ -51,6 +51,12 @@ Five small experiments you can run in a browser. In one, I tested every way to s
 `19 possible cuts → 524,288 partitions → 262,144 failures`
 
 [Break the parser](https://sparshsharma.lol/reference/sse-line-endings) · [Allocate ten crates](https://sparshsharma.lol/reference/offline-reservations) · [Explore all five](https://sparshsharma.lol/reference)
+
+---
+
+### Independent research　[Noemarium](https://sparshsharmadev.github.io/noemarium/)
+
+[The Seven-Day Earth](https://sparshsharmadev.github.io/noemarium/research/seven-day-earth/) · Can you recover the working week from a single pixel? Explore the satellite observations and run the analysis from the published daily data.
 
 ---
 
