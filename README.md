@@ -18,7 +18,19 @@ If I send you a video before boarding a train, I should still be able to play it
 
 ---
 
-### 02　[Manshverse](https://github.com/sparshsharmadev/manshverse-web)
+### 02　[Noemarium](https://noemarium.me/)
+
+<sub>INDEPENDENT RESEARCH　 /　 INTERACTIVE ARTICLES　 /　 DATA VISUALIZATION</sub>
+
+Independent research and interactive articles. Noemarium makes published satellite and environmental data explorable, turning one narrow question into a set of readable observations and tools you can test yourself.
+
+`1,064 NASA EPIC capture times → weekdays, median, mean`
+
+[The Seven-Day Earth](https://noemarium.me/research/seven-day-earth/) · [Can a camera keep a week?](https://noemarium.me/research/camera-week/) · [Explore Noemarium](https://noemarium.me/)
+
+---
+
+### 03　[Manshverse](https://github.com/sparshsharmadev/manshverse-web)
 
 <sub>AI CHAT　 /　 REACT　 /　 WEB + ANDROID</sub>
 
@@ -30,7 +42,7 @@ One conversation can use several models. Manshverse reads each request, picks a 
 
 ---
 
-### 03　[Avacadooh](https://github.com/sparshsharmadev/avacadooh)
+### 04　[Avacadooh](https://github.com/sparshsharmadev/avacadooh)
 
 <sub>LOCAL AI　 /　 RUST + C++　 /　 WINDOWS + LINUX</sub>
 
@@ -42,7 +54,7 @@ A desktop app for running models locally. Before you commit to a multi-gigabyte 
 
 ---
 
-### 04　[Edge cases](https://sparshsharma.lol/reference)
+### 05　[Edge cases](https://sparshsharma.lol/reference)
 
 <sub>INTERACTIVE EXPERIMENTS　 /　 JAVASCRIPT　 /　 BROWSER + NODE.JS</sub>
 
@@ -51,14 +63,6 @@ Five small experiments you can run in a browser. In one, I tested every way to s
 `19 possible cuts → 524,288 partitions → 262,144 failures`
 
 [Break the parser](https://sparshsharma.lol/reference/sse-line-endings) · [Allocate ten crates](https://sparshsharma.lol/reference/offline-reservations) · [Explore all five](https://sparshsharma.lol/reference)
-
----
-
-### Independent research　[Noemarium](https://noemarium.me/)
-
-[Can a camera keep a week?](https://noemarium.me/research/camera-week/) · Compare 1,064 NASA EPIC capture times by weekday. Switch from median to mean and watch the gap shrink.
-
-[The Seven-Day Earth](https://noemarium.me/research/seven-day-earth/) · Can you recover the working week from a single pixel? Explore the satellite observations and run the analysis from the published daily data.
 
 ---
 
