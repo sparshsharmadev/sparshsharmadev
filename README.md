@@ -54,7 +54,7 @@ A desktop app for running models locally. Before you commit to a multi-gigabyte 
 
 ---
 
-### 05　[Edge cases](https://sparshsharma.lol/reference)
+### [Edge cases](https://sparshsharma.lol/reference)
 
 <sub>INTERACTIVE EXPERIMENTS　 /　 JAVASCRIPT　 /　 BROWSER + NODE.JS</sub>
 
