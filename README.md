@@ -56,10 +56,12 @@ Five small experiments you can run in a browser. In one, I tested every way to s
 
 ### Independent research　[Noemarium](https://noemarium.me/)
 
+[Can a camera keep a week?](https://noemarium.me/research/camera-week/) · Compare 1,064 NASA EPIC capture times by weekday. Switch from median to mean and watch the gap shrink.
+
 [The Seven-Day Earth](https://noemarium.me/research/seven-day-earth/) · Can you recover the working week from a single pixel? Explore the satellite observations and run the analysis from the published daily data.
 
 ---
 
-I’m Sparsh Sharma, a computer science student from Bengaluru and a technical co-lead at [bits&bytes Bengaluru](https://bangalore.gobitsnbytes.org/team). I spot planes for fun and made [a daylight simulator to find the midnight sun](https://sparshsharma.lol/blog/midnight-sun).
+I’m Sparsh Sharma, a computer science student from Bengaluru and a technical co-lead at [bits&bytes Bengaluru](https://bangalore.gobitsnbytes.org/team). I spot planes for fun and made [a daylight simulator to find the midnight sun](https://noemarium.me/research/midnight-sun/data/).
 
 Open to remote frontend or full-stack internships and small freelance projects. [Get in touch](mailto:sparshsharmadev@gmail.com).
