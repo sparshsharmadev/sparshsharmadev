@@ -1,7 +1,7 @@
 <img src="./readme-banner.png" width="100%" alt="Sparsh Sharma, software developer. A moonlit lake in pixel art.">
 
 <p align="center">
-  <a href="https://noemarium.me/">Portfolio</a> · <a href="https://noemarium.me/">Noemarium</a> · <a href="https://sparshsharma.lol/reference">Experiments</a> · <a href="https://sparshsharma.lol/resume">Résumé</a> · <a href="mailto:sparshsharmadev@gmail.com">Email</a>
+  <a href="https://sparshsharma.lol/">Portfolio</a> · <a href="https://noemarium.me/">Noemarium</a> · <a href="https://sparshsharma.lol/reference">Experiments</a> · <a href="https://sparshsharma.lol/resume">Résumé</a> · <a href="mailto:sparshsharmadev@gmail.com">Email</a>
 </p>
 
 ### 01　[Syzweft](https://github.com/sparshsharmadev/syzweft)
